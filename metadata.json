@@ -1,0 +1,9 @@
+
+{
+  "name": "VANHA - Chatbot Hóa học – Thầy Hà",
+  "description": "AI chuyên gia Hóa học THPT Việt Nam giúp giải bài tập siêu tốc, chính xác và ngắn gọn theo chuẩn SGK.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
